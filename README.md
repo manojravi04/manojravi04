@@ -1,6 +1,6 @@
 Hi, I'm Manoj 
 
-I'm a fourth-year Software Engineering student at York University interested in
+I'm a Software Engineering student at York University interested in
 full-stack, mobile, and software testing roles.
 
 I enjoy building practical applications with React, Python, FastAPI, Flutter,
